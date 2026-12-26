@@ -1,0 +1,23 @@
+[
+  { "type": "assert", "selector": ".hero h1", "property": "text", "equals": "Научитесь делать сайты на HTML, CSS и JavaScript" },
+  { "type": "click", "selector": ".hero-cta [data-goto=\"start\"]" },
+  { "type": "assert", "selector": ".lesson h1", "property": "text", "equals": "Старт: как устроен веб" },
+  { "type": "fill", "selector": "#editor", "value": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Первая страница</title>\n</head>\n<body>\n  <h1>Привет, мир!</h1>\n  <p>Я учусь делать сайты с нуля.</p>\n</body>\n</html>" },
+  { "type": "click", "selector": "#btn-check" },
+  { "type": "assert", "selector": "#check-results .check-item", "property": "class", "equals": "check-item ok" },
+  { "type": "assert", "selector": "#complete-box .complete-reqs .req:nth-child(2)", "property": "class", "equals": "req ok" },
+  { "type": "click", "selector": ".top-link" },
+  { "type": "assert", "selector": ".ref-view h1", "property": "text", "equals": "Шпаргалка по HTML, CSS и JavaScript" },
+  { "type": "fill", "selector": "#ref-search", "value": "querySelector" },
+  { "type": "assert", "selector": ".ref-item:not([hidden]) code", "property": "text", "equals": "document.querySelector(\".btn\")" },
+  { "type": "click", "selector": ".brand" },
+  { "type": "assert", "selector": ".exam-cta h2", "property": "text", "equals": "20 вопросов по HTML, CSS и JavaScript" },
+  { "type": "click", "selector": ".exam-cta [data-exam]" },
+  { "type": "assert", "selector": ".exam-view h1", "property": "text", "equals": "Итоговая проверка знаний" },
+  { "type": "click", "selector": "[data-exam-start]" },
+  { "type": "assert", "selector": ".exam-counter b", "property": "text", "equals": "1" },
+  { "type": "click", "selector": ".exam-option" },
+  { "type": "assert", "selector": ".exam-option", "property": "aria-pressed", "equals": "true" },
+  { "type": "click", "selector": "[data-exam-next]" },
+  { "type": "assert", "selector": ".exam-counter b", "property": "text", "equals": "2" }
+]

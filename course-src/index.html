@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Код с нуля — интерактивный курс HTML, CSS и JavaScript</title>
+<meta name="description" content="Интерактивный курс HTML, CSS и JavaScript с нуля: теория, тесты, редактор кода, практические задания с автопроверкой и итоговая проверка знаний из 20 вопросов. Прогресс сохраняется в браузере.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="topbar">
+  <button class="menu-btn" id="menu-btn" type="button" aria-label="Открыть программу курса" aria-expanded="false" aria-controls="sidebar">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <a class="brand" href="#/" aria-label="Код с нуля — на главную">
+    <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+    <span class="brand-text">
+      <span class="brand-name">Код с нуля</span>
+      <span class="brand-sub">HTML · CSS · JS</span>
+    </span>
+  </a>
+  <div class="top-progress">
+    <span class="progress-label" id="top-count">0 / 0 уроков</span>
+    <span class="progress-track" aria-hidden="true"><span class="progress-fill" id="top-fill"></span></span>
+  </div>
+  <a class="top-link" href="#/ref" aria-label="Справочник" title="Справочник">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 2.5h7.5a2 2 0 0 1 2 2V13.5H5a2 2 0 0 1-2-2V2.5ZM3 11.5a2 2 0 0 1 2-2h7.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <span class="top-link-text">Справочник</span>
+  </a>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Программа курса">
+  <div class="side-title">Программа курса</div>
+  <nav id="side-nav" aria-label="Уроки курса"></nav>
+</aside>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<main class="main" id="main" tabindex="-1"></main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="sandbox" aria-hidden="true"></div>
+
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

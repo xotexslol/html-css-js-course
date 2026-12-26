@@ -1,0 +1,11 @@
+[
+  { "type": "assert", "selector": ".exam-cta h2", "property": "text", "equals": "20 вопросов по HTML, CSS и JavaScript" },
+  { "type": "click", "selector": ".exam-cta [data-exam]" },
+  { "type": "assert", "selector": ".exam-view h1", "property": "text", "equals": "Итоговая проверка знаний" },
+  { "type": "click", "selector": "[data-exam-start]" },
+  { "type": "assert", "selector": ".exam-counter b", "property": "text", "equals": "1" },
+  { "type": "click", "selector": ".exam-option" },
+  { "type": "assert", "selector": ".exam-option", "property": "aria-pressed", "equals": "true" },
+  { "type": "click", "selector": "[data-exam-next]" },
+  { "type": "assert", "selector": ".exam-counter b", "property": "text", "equals": "2" }
+]
